@@ -2,6 +2,7 @@
 
 A recursive fractal tree renderer in pure C. No external libraries. Outputs a `.ppm` image.
 
+![Fractial tree][tree.png]
 ---
 
 ## Build & Run
